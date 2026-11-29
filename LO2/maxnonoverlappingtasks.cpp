@@ -13,6 +13,11 @@ bool compare(pair<int, int> a, pair<int, int> b)
 int maxNonOverLappingTasks(vector<pair<int, int>> &tasks)
 {
 
+    if(tasks.empty()){
+        cout << "this vector is empty";
+        return;
+    }
+    
     // Sort tasks by their ending times
     sort(tasks.begin(), tasks.end(), compare);
 

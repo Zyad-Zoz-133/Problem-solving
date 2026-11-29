@@ -12,14 +12,13 @@ int cutRod(vector<int> &price)
       // Get the length of the rod
       int n = price.size();
 
-      // Create a DP array and initialize all values with 0
+      // Create a DP vector and initialize all values with 0
       // dp[i] stores the maximum profit for a rod of length i
       vector<int> dp(n + 1, 0);
 
       // Loop through all possible rod lengths
       for (int i = 1; i <= n; i++)
       {
-
             // Try all possible first cut lengths
             for (int j = 1; j <= i; j++)
             {
@@ -46,5 +45,4 @@ int main()
       // Print the maximum possible profit
       cout << cutRod(price);
 
-      return 0;
 }
