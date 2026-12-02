@@ -2,41 +2,35 @@
 #include <vector>
 using namespace std;
 
-void isprime (int n){
+void seiveprime (int n){
+
       if (n<2){
-            cout << "no prime number exists in this range";
-            return;
+            cout << "No prime numbers existis in this range";
+            return ;
       }
 
-      // mark all number as prime
-
-      vector<bool> prime(n+1,true);
-       
-      // 0 and 1  are always not prime
+      vector<bool> prime (n+1,true);
 
       prime[0]=prime[1]=false;
 
-      for(int p = 2;p*p<=n;p++){
+      for(int p = 2;p*p<n;p++){
             if(prime[p]){
-                  for (int i =p*p;i<=n;i+=p){
-                        prime [i]=false;
-                  }
+            for(int i = p*p ; i <= n;i+=p){
+                  prime[i]=false;
             }
       }
 
-      // print all  primes in the range 
+      }
 
-      for (int i = 0; i <= n; i++)
-      {
+      for (int i = 0;i<prime.size();i++){
             if(prime[i]){
-                  cout <<  i << " ";
+                  cout << i << " ";
             }
       }
-      
-      
+
 }
 
 int main (){
-      int n = 20;
-      isprime(n);     
+      int n = 20 ;
+      seiveprime (n);
 }
