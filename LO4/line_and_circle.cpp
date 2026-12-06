@@ -24,7 +24,7 @@ void lineAndCircle(int m, int h, int c, int k, int r)
 
             // Calculate the intersection point
             double x = -b / (2 * a);
-            double y = x * m + h;
+            double y = x * m + c;
 
             cout << " and the point is: (" << x << ',' << y << ')';
       }
