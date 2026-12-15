@@ -10,8 +10,8 @@ void lineAndCircle(int m, int h, int c, int k, int r)
 
       // Coefficients of the quadratic equation
       double a = 1 + m * m;
-      double b = 2 * m * (h - k) - 2 * c;
-      double C = c * c + (h - k) * (h - k) - r * r;
+      double b = 2 * m * (c - k) - 2 * c;
+      double C = c * c + (c - k) * (c - k) - r * r;
 
       // Calculate the discriminant
       double d = (b * b) - (4 * a * C);
