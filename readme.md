@@ -19,11 +19,11 @@ Below is an automatically generated index of the problems I've solved, organized
 <!-- PROBLEMS-INDEX-START -->
 ## Problem Solving Index
 
-**Total problem links found: 22**
+**Total problem links found: 25**
 
 ### Primary School
 
-**Total problem links found: 14**
+**Total problem links found: 17**
 
 | Folder | File | Problem Link |
 |---|---|---|
@@ -37,10 +37,13 @@ Below is an automatically generated index of the problems I've solved, organized
 | `LO2` | `LO2/fib.cpp` | [Open Problem](https://leetcode.com/problems/fibonacci-number/description/) |
 | `LO2` | `LO2/find all subset.cpp` | [Open Problem](https://leetcode.com/problems/subsets/description/) |
 | `LO2` | `LO2/fractionalKnapSack.cpp` | [Open Problem](https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1) |
+| `LO2` | `LO2/maxnonoverlappingtasks.cpp` | [Open Problem](https://leetcode.com/problems/non-overlapping-intervals/description/) |
 | `LO2` | `LO2/mergeSort.cpp` | [Open Problem](https://leetcode.com/problems/sort-an-array/) |
 | `LO2` | `LO2/reverse bits .cpp` | [Open Problem](https://leetcode.com/problems/reverse-bits/description/?envType=problem-list-v2&envId=divide-and-conquer) |
 | `LO2` | `LO2/rodeCut.cpp` | [Open Problem](https://www.geeksforgeeks.org/problems/rod-cutting0840/1) |
 | `LO2` | `LO2/search insert position.cpp` | [Open Problem](https://leetcode.com/problems/search-insert-position/description/?envType=problem-list-v2&envId=binary-search) |
+| `LO4` | `LO4/line_and_circle.cpp` | [Open Problem](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/description/) |
+| `LO5` | `LO5/LCS.cpp` | [Open Problem](https://leetcode.com/problems/longest-common-subsequence/) |
 
 ### Self Learning
 
