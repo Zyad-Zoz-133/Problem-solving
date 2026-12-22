@@ -11,7 +11,7 @@ int LCS(string text1, string text2) {
 
       // Create a DP table initialized with zeros
       // dp[i][j] represents the LCS length of the first i characters of both strings
-      vector<vector<int>> dp(n + 1, vector<int>(m + 1, 0));
+      vector<vector<int> >dp(n + 1, vector<int>(m + 1, 0));
 
       // Fill the DP table using a bottom-up approach
       for (int i = 1; i <= n; i++) {
